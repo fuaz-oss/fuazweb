@@ -1,0 +1,4 @@
+content:
+  - name: admission-notice
+    type: file
+    path: src/pages/admissions/first-batch-2026.md
